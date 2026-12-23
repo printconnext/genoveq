@@ -1,4 +1,4 @@
-:HL["/genoveq/_next/static/chunks/be7d3294a8e0a7c9.css","style"]
+:HL["/genoveq/_next/static/chunks/1ce7dd41036f8235.css","style"]
 :HL["/genoveq/_next/static/media/0bbfe7d70ca362ab-s.p.472d51dc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/genoveq/_next/static/media/118b6ed7ac256a99-s.p.772b3575.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/genoveq/_next/static/media/1e23e5114abf0db3-s.p.b3163490.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -27,4 +27,4 @@
 :HL["/genoveq/_next/static/media/e9ed0bc71a38d6c1-s.p.084aa6b5.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/genoveq/_next/static/media/fa761a580272bc13-s.p.e2092e04.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/genoveq/_next/static/media/fdbfb7080a87a334-s.p.3be6c8ae.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-0:{"buildId":"mBtpnYM7zObl5SrwIljnS","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"ab0hNoL-4lQVMvZ9NFetp","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
