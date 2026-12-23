@@ -1,109 +1,63 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #0f172a;
-
-  /* Genoveq Palette - Medical Theme */
-  --color-genoveq-blue-50: #f0f7ff;
-  --color-genoveq-blue-100: #e0f0fe;
-  --color-genoveq-blue-200: #bae3fd;
-  --color-genoveq-blue-300: #7ccbfd;
-  --color-genoveq-blue-400: #36b2fa;
-  --color-genoveq-blue-500: #0c99eb;
-  --color-genoveq-blue-600: #007ac9;
-  --color-genoveq-blue-700: #0161a3;
-  --color-genoveq-blue-800: #065386;
-  --color-genoveq-blue-900: #0a456f;
-  /* Deep Corporate Blue */
-  --color-genoveq-blue-950: #002E6D;
-  /* User requested Navbar BG */
-
-  --color-genoveq-gold-50: #fbf8e8;
-  --color-genoveq-gold-100: #f6efca;
-  --color-genoveq-gold-200: #edde9a;
-  --color-genoveq-gold-300: #e3cc6a;
-  --color-genoveq-gold-400: #d4af37;
-  --color-genoveq-gold-500: #b5952f;
-  --color-genoveq-gold-600: #937826;
-  --color-genoveq-gold-700: #735d1e;
-  --color-genoveq-gold-800: #534316;
-  --color-genoveq-gold-900: #33290e;
-  --color-genoveq-gold-950: #1a1507;
+  --ink: #061a31;
+  --ink-soft: #082a4e;
+  --gold: #d9ba64;
+  --paper: #faf8f2;
+  --mist: #eaf2f4;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-sarabun), var(--font-inter), sans-serif;
-  --font-kanit: var(--font-kanit), var(--font-prompt), sans-serif;
-
-  --color-primary: var(--color-genoveq-blue-900);
-  --color-secondary: var(--color-genoveq-gold-500);
-
-  /* Genoveq Colors */
-  --color-genoveq-blue-50: var(--color-genoveq-blue-50);
-  --color-genoveq-blue-100: var(--color-genoveq-blue-100);
-  --color-genoveq-blue-200: var(--color-genoveq-blue-200);
-  --color-genoveq-blue-300: var(--color-genoveq-blue-300);
-  --color-genoveq-blue-400: var(--color-genoveq-blue-400);
-  --color-genoveq-blue-500: var(--color-genoveq-blue-500);
-  --color-genoveq-blue-600: var(--color-genoveq-blue-600);
-  --color-genoveq-blue-700: var(--color-genoveq-blue-700);
-  --color-genoveq-blue-800: var(--color-genoveq-blue-800);
-  --color-genoveq-blue-900: var(--color-genoveq-blue-900);
-  --color-genoveq-blue-950: var(--color-genoveq-blue-950);
-
-  /* Genoveq Gold Theme */
-  --color-genoveq-gold-50: var(--color-genoveq-gold-50);
-  --color-genoveq-gold-100: var(--color-genoveq-gold-100);
-  --color-genoveq-gold-200: var(--color-genoveq-gold-200);
-  --color-genoveq-gold-300: var(--color-genoveq-gold-300);
-  --color-genoveq-gold-400: var(--color-genoveq-gold-400);
-  --color-genoveq-gold-500: var(--color-genoveq-gold-500);
-  --color-genoveq-gold-600: var(--color-genoveq-gold-600);
-  --color-genoveq-gold-700: var(--color-genoveq-gold-700);
-  --color-genoveq-gold-800: var(--color-genoveq-gold-800);
-  --color-genoveq-gold-900: var(--color-genoveq-gold-900);
-  --color-genoveq-gold-950: var(--color-genoveq-gold-950);
-  --color-genoveq-gold-1000: var(--color-genoveq-gold-1000);
-
-  --color-slate-50: #f8fafc;
-  --color-slate-100: #f1f5f9;
-  --color-slate-200: #e2e8f0;
-  --color-slate-300: #cbd5e1;
-  --color-slate-400: #94a3b8;
-  --color-slate-500: #64748b;
-  --color-slate-600: #475569;
-  --color-slate-700: #334155;
-  --color-slate-800: #1e293b;
-  --color-slate-900: #0f172a;
+  --font-sans: var(--font-sarabun), sans-serif;
+  --font-display: var(--font-kanit), sans-serif;
 }
 
-.bg-gold-gradient {
-  background-image: linear-gradient(135deg, var(--color-genoveq-gold-400), var(--color-genoveq-gold-600));
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: #172033; font-family: var(--font-sarabun), sans-serif; }
+h1, h2, h3, .brand-wordmark { font-family: var(--font-kanit), sans-serif; }
+a { text-underline-offset: 4px; }
+::selection { background: #d9ba64; color: #061a31; }
+
+.brand-wordmark { display: block; font-size: 1.35rem; font-weight: 600; letter-spacing: .24em; color: #fff; }
+.nav-link { position: relative; font-size: .85rem; color: #cbd5e1; transition: color .2s ease; }
+.nav-link:hover { color: #fff; }
+.nav-link::after { content: ""; position: absolute; left: 0; right: 100%; bottom: -.5rem; height: 1px; background: var(--gold); transition: right .25s ease; }
+.nav-link:hover::after { right: 0; }
+
+.section-pad { padding-block: clamp(5.5rem, 10vw, 9rem); content-visibility: auto; contain-intrinsic-size: 900px; }
+.section-kicker { color: #9a6f15; font-size: .75rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
+.section-title { margin-top: 1rem; color: var(--ink-soft); font-size: clamp(2.6rem, 5vw, 4.9rem); font-weight: 600; line-height: 1.05; letter-spacing: -.035em; text-wrap: balance; }
+
+.button-gold, .button-ghost, .button-navy, .button-outline { display: inline-flex; min-height: 3.35rem; align-items: center; justify-content: center; border-radius: 999px; padding: .9rem 1.6rem; font-weight: 600; transition: transform .2s ease, background-color .2s ease, border-color .2s ease; }
+.button-gold { background: var(--gold); color: var(--ink); }
+.button-gold:hover { background: #efd782; transform: translateY(-2px); }
+.button-ghost { border: 1px solid rgba(255,255,255,.3); color: #fff; backdrop-filter: blur(8px); }
+.button-ghost:hover { border-color: rgba(255,255,255,.7); background: rgba(255,255,255,.08); transform: translateY(-2px); }
+.button-navy { background: var(--ink-soft); color: #fff; }
+.button-navy:hover { background: #0d3c6b; transform: translateY(-2px); }
+.button-outline { border: 1px solid #bdc6cf; color: var(--ink-soft); }
+.button-outline:hover { border-color: var(--ink-soft); transform: translateY(-2px); }
+
+.hero-grid { background-image: linear-gradient(rgba(255,255,255,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.055) 1px, transparent 1px); background-size: 64px 64px; mask-image: linear-gradient(to right, black, transparent 80%); }
+.group-card { position: relative; transition: transform .35s ease, background-color .35s ease; }
+.group-card:hover { z-index: 2; transform: translateY(-6px); background: white; }
+.group-number { display: grid; width: 3.5rem; height: 3.5rem; place-items: center; border-radius: 50%; font-family: ui-monospace, monospace; font-weight: 700; }
+.group-number.teal { background: #dcefed; color: #12645e; }
+.group-number.gold { background: #f2e9cc; color: #8c681c; }
+.group-number.blue { background: #dce8f2; color: #17598f; }
+
+@keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+.animate-rise { animation: rise .85s cubic-bezier(.2,.75,.25,1) both; }
+
+@media (max-width: 767px) {
+  .hero-shell { min-height: 720px; }
+  .hero-shell > img { opacity: .35; }
+  .section-title { line-height: 1.12; }
 }
 
-.bg-gold-logo {
-  background-image: linear-gradient(135deg, var(--color-genoveq-gold-400), var(--color-genoveq-gold-500));
-}
-
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-sarabun), var(--font-inter), sans-serif;
-}
-
-h1,
-h2,
-h3 {
-  font-family: var(--font-kanit), var(--font-prompt), sans-serif;
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }

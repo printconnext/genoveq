@@ -1,11 +1,6 @@
 import type { Metadata } from "next";
-import { Inter, Prompt, Kanit, Sarabun } from "next/font/google";
+import { Prompt, Kanit, Sarabun } from "next/font/google";
 import "./globals.css";
-
-const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin"],
-});
 
 const prompt = Prompt({
   variable: "--font-prompt",
@@ -26,8 +21,8 @@ const sarabun = Sarabun({
 });
 
 export const metadata: Metadata = {
-  title: "Genoveq | ผลิตภัณฑ์เสริมอาหารแม่นยำเพื่อสุขภาพเชิงรุก",
-  description: "คืนความสมดุลพื้นฐาน เพื่อศักยภาพสูงสุดของชีวิต ด้วยวิทยาศาสตร์เบื้องหลังสุขภาพองค์รวม",
+  title: "VectraCore Pro | ข้อมูลผลิตภัณฑ์และหลักฐานทางวิทยาศาสตร์",
+  description: "ข้อมูลสูตร 16 องค์ประกอบ แนวคิด Tri-Synergy หลักฐานอ้างอิง และข้อควรระวังของผลิตภัณฑ์เสริมอาหาร VectraCore Pro",
 };
 
 export default function RootLayout({
@@ -38,7 +33,7 @@ export default function RootLayout({
   return (
     <html lang="th">
       <body
-        className={`${inter.variable} ${prompt.variable} ${kanit.variable} ${sarabun.variable} antialiased font-sans`}
+        className={`${prompt.variable} ${kanit.variable} ${sarabun.variable} antialiased font-sans`}
       >
         {children}
       </body>
