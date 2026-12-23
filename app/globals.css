@@ -29,6 +29,8 @@ a { text-underline-offset: 4px; }
 .section-pad { padding-block: clamp(5.5rem, 10vw, 9rem); content-visibility: auto; contain-intrinsic-size: 900px; }
 .section-kicker { color: #9a6f15; font-size: .75rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
 .section-title { margin-top: 1rem; color: var(--ink-soft); font-size: clamp(2.6rem, 5vw, 4.9rem); font-weight: 600; line-height: 1.05; letter-spacing: -.035em; text-wrap: balance; }
+.section-kicker-inverse { color: #f0c969; }
+.section-title-inverse { color: #f8fbff; text-shadow: 0 2px 24px rgba(0, 0, 0, .22); }
 
 .button-gold, .button-ghost, .button-navy, .button-outline { display: inline-flex; min-height: 3.35rem; align-items: center; justify-content: center; border-radius: 999px; padding: .9rem 1.6rem; font-weight: 600; transition: transform .2s ease, background-color .2s ease, border-color .2s ease; }
 .button-gold { background: var(--gold); color: var(--ink); }

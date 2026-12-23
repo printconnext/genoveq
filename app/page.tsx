@@ -60,7 +60,7 @@ export default function Home() {
       <section className="section-pad bg-[#061a31] text-white">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
           <div className="grid gap-10 lg:grid-cols-[.75fr_1.25fr] lg:items-center">
-            <div><p className="section-kicker text-[#d9ba64]">Educational pathway</p><h2 className="section-title text-white">แผนผังช่วยให้เข้าใจ<br />ไม่ใช่หลักฐานประสิทธิผล</h2><p className="mt-7 leading-8 text-slate-300">ภาพนี้สรุปสองกระบวนการหลักและสามแขนงการทำงานของ HCY พร้อมรูปแบบสารอาหารที่เกี่ยวข้อง ใช้เพื่อการศึกษาเชิงชีวเคมี ไม่รับรองผลของผลิตภัณฑ์สำเร็จรูป</p></div>
+            <div><p className="section-kicker section-kicker-inverse">Educational pathway</p><h2 className="section-title section-title-inverse">แผนผังช่วยให้เข้าใจ<br />ไม่ใช่หลักฐานประสิทธิผล</h2><p className="mt-7 leading-8 text-slate-200">ภาพนี้สรุปสองกระบวนการหลักและสามแขนงการทำงานของ HCY พร้อมรูปแบบสารอาหารที่เกี่ยวข้อง ใช้เพื่อการศึกษาเชิงชีวเคมี ไม่รับรองผลของผลิตภัณฑ์สำเร็จรูป</p></div>
             <div className="overflow-hidden rounded-[1.75rem] border border-white/10 bg-white p-3 shadow-2xl"><Image src="/genoveq/hcy-pathway.png" alt="แผนผังเมแทบอลิซึมของโฮโมซิสเทอีน" width={1273} height={858} className="h-auto w-full rounded-2xl" /></div>
           </div>
         </div>
