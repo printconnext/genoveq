@@ -7,7 +7,7 @@ export default function Hero() {
             {/* Background Decorative Elements */}
             <div className="absolute top-0 right-0 w-full h-full overflow-hidden z-0 pointer-events-none opacity-10">
                 <Image
-                    src="/vector.svg"
+                    src="/genoveq/vector.svg"
                     alt="Decorative Vector"
                     fill
                     className="object-cover object-center mix-blend-multiply dark:mix-blend-overlay"
@@ -56,7 +56,7 @@ export default function Hero() {
                     <div className="md:w-1/2 relative">
                         <div className="relative z-10 rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
                             <Image
-                                src="/hero-showcase.png"
+                                src="/genoveq/hero-showcase.png"
                                 alt="Product Showcase or Happy Family"
                                 width={800}
                                 height={600}

@@ -9,7 +9,7 @@ export default function FeatureSection() {
             ingredients: "Choline Bitartrate, Zinc และวิตามินบีรวม (B2, B6, B9, B12)",
             quote: "\"Precision nutrients for optimal homocysteine metabolism and internal balance.\"",
             bg: "bg-genoveq-blue-500",
-            image: "/sinc1.svg",
+            image: "/genoveq/sinc1.svg",
         },
         {
             title: "SYSTEMIC INTEGRITY MATRIX™",
@@ -18,7 +18,7 @@ export default function FeatureSection() {
             ingredients: "Vitamin K2 (MK-7), Vitamin D3 และ Magnesium Bisglycinate",
             quote: "\"Advanced synergy for structural strength and precise calcium management.\"",
             bg: "bg-gold-gradient",
-            image: "/sinc2.svg",
+            image: "/genoveq/sinc2.svg",
         },
         {
             title: "CYTO-DEFENSE & ENERGEN™",
@@ -27,7 +27,7 @@ export default function FeatureSection() {
             ingredients: "Coenzyme Q10, Astaxanthin และ L-Glutathione Complex",
             quote: "\"Mitochondrial energy support and multi-layer cellular protection.\"",
             bg: "bg-indigo-500",
-            image: "/sinc3.svg",
+            image: "/genoveq/sinc3.svg",
         },
     ];
 
@@ -39,7 +39,7 @@ export default function FeatureSection() {
                 {/* Vector Background */}
                 <div className="absolute top-0 left-0 w-full h-full overflow-hidden opacity-10 z-0">
                     <Image
-                        src="/vector.svg"
+                        src="/genoveq/vector.svg"
                         alt="Background Pattern"
                         fill
                         className="object-cover object-center mix-blend-multiply dark:mix-blend-overlay"

@@ -10,8 +10,8 @@ export default function Footer() {
                     <div className="md:col-span-2">
                         <Link href="/" className="inline-block mb-6">
                             <div className="h-12 w-48 bg-gold-logo" style={{
-                                maskImage: 'url("/logo-genoveq.png")',
-                                WebkitMaskImage: 'url("/logo-genoveq.png")',
+                                maskImage: 'url("/genoveq/logo-genoveq.png")',
+                                WebkitMaskImage: 'url("/genoveq/logo-genoveq.png")',
                                 maskSize: 'contain',
                                 WebkitMaskSize: 'contain',
                                 maskRepeat: 'no-repeat',

@@ -45,7 +45,7 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="relative rounded-2xl overflow-hidden shadow-lg aspect-[3/2] group border border-slate-100">
               <Image
-                src="/science-hcy-new.png"
+                src="/genoveq/science-hcy-new.png"
                 alt="Scientific Mechanism Diagram 1"
                 fill
                 className="object-cover transform group-hover:scale-105 transition-transform duration-700"
@@ -53,7 +53,7 @@ export default function Home() {
             </div>
             <div className="relative rounded-2xl overflow-hidden shadow-lg aspect-[3/2] group border border-slate-100">
               <Image
-                src="/science-hcy-2.png"
+                src="/genoveq/science-hcy-2.png"
                 alt="Scientific Mechanism Diagram 2"
                 fill
                 className="object-cover transform group-hover:scale-105 transition-transform duration-700"
@@ -61,7 +61,7 @@ export default function Home() {
             </div>
             <div className="relative rounded-2xl overflow-hidden shadow-lg aspect-[3/2] group border border-slate-100">
               <Image
-                src="/science-hcy-3.png"
+                src="/genoveq/science-hcy-3.png"
                 alt="Scientific Mechanism Diagram 3"
                 fill
                 className="object-cover transform group-hover:scale-105 transition-transform duration-700"
@@ -100,7 +100,7 @@ export default function Home() {
         {/* Background Vector */}
         <div className="absolute top-0 left-0 w-full h-full z-0 pointer-events-none opacity-10">
           <Image
-            src="/vector.svg"
+            src="/genoveq/vector.svg"
             alt="Decorative Vector"
             fill
             className="object-cover object-center mix-blend-multiply dark:mix-blend-overlay"
@@ -111,7 +111,7 @@ export default function Home() {
             <div className="w-full md:w-1/2 px-6 mb-12 md:mb-0">
               <div className="relative w-full aspect-square rounded-3xl shadow-xl overflow-hidden border-4 border-white">
                 <Image
-                  src="/product-vectracore.png"
+                  src="/genoveq/product-vectracore.png"
                   alt="VectraCore Pro Product"
                   fill
                   className="object-cover"
@@ -173,7 +173,7 @@ export default function Home() {
 
           <div className="relative w-full max-w-4xl mx-auto h-[500px] rounded-2xl overflow-hidden mb-12 shadow-lg">
             <Image
-              src="/business-partner.png"
+              src="/genoveq/business-partner.png"
               alt="Business Partnership"
               fill
               className="object-cover"

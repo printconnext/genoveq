@@ -6,7 +6,6 @@ const nextConfig: NextConfig = {
     unoptimized: true,
   },
   basePath: '/genoveq',
-  assetPrefix: '/genoveq',
 };
 
 export default nextConfig;
